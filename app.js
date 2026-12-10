@@ -106,7 +106,7 @@ function setLanguage(next) {
   languageButton.setAttribute('aria-label',next==='en'?'切換至繁體中文':'Switch to English');
   languageButton.hreflang=next==='en'?'zh-Hant':'en';
   languageButton.href=(next==='en'?'zh.html':'index.html')+window.location.hash;
-  document.querySelectorAll('[data-resume]').forEach(link=>link.href=next==='en'?'assets/Yu-Ju_Yang_Resume.pdf':'assets/Yu-Ju_Yang_Resume_ZH.pdf');
+  document.querySelectorAll('[data-resume]').forEach(link=>link.href=next==='en'?'assets/yujuyang_resume.pdf':'assets/楊侑儒履歷.pdf');
   document.querySelector('nav').setAttribute('aria-label',next==='en'?'Main navigation':'主要導覽');
   document.querySelector('.circle-link').setAttribute('aria-label',next==='en'?'Explore selected work':'瀏覽精選專案');
   document.title=next==='en'?'Yu-Ju Yang | AI / LLM Application Engineer':'楊侑儒 Harry Yang｜AI / LLM 應用工程師';
